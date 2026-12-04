@@ -13,7 +13,10 @@ I turn messy data into clear, useful insights. I'm a final-year MSc Data Science
 - Owned the core web scraping logic, diagnosed image URLs that failed to crawl, and re-crawled them to recover missing images and improve data completeness.
 
 **Data Science Intern, TripleM Infotech Solutions Pvt Ltd** (Jun 2024)
-- Completed an end-to-end classification project in Python, from preprocessing to model evaluation.
+- Developed an **Autism Spectrum Disorder (ASD) Prediction System** using Machine Learning to identify potential ASD indicators from behavioural and demographic data.
+- Performed data preprocessing, exploratory data analysis (EDA), and feature selection to prepare data for model development.
+- Trained and evaluated machine learning classification models to predict potential ASD indicators.
+- Integrated the prediction model into a **Streamlit web application** for interactive predictions and user-friendly access.
 
 ---
 
